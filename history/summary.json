@@ -99,11 +99,11 @@
     "icon": "https://www.ilias.fh-dortmund.de/ilias/templates/default/images/favicon.ico",
     "slug": "portal",
     "status": "down",
-    "uptime": "95.49%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.07%",
-    "uptimeYear": "99.71%",
+    "uptime": "95.48%",
+    "uptimeDay": "95.14%",
+    "uptimeWeek": "99.31%",
+    "uptimeMonth": "97.91%",
+    "uptimeYear": "99.69%",
     "time": 1097,
     "timeDay": 787,
     "timeWeek": 999,
@@ -115,7 +115,7 @@
       "2026-10-29": 26,
       "2026-11-21": 419,
       "2026-11-22": 425,
-      "2026-12-16": 0
+      "2026-12-16": 70
     }
   },
   {
