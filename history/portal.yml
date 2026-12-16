@@ -1,7 +1,7 @@
 url: https://portal.fh-dortmund.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces
-status: up
-code: 200
-responseTime: 892
-lastUpdated: 2026-12-15T16:26:45.351Z
+status: down
+code: 503
+responseTime: 682
+lastUpdated: 2026-12-16T10:06:18.823Z
 startTime: 2024-09-05T20:17:02.416Z
 generator: Upptime <https://github.com/upptime/upptime>
