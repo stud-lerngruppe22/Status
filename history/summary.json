@@ -102,7 +102,7 @@
     "uptime": "95.45%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "92.69%",
-    "uptimeMonth": "96.76%",
+    "uptimeMonth": "97.05%",
     "uptimeYear": "99.57%",
     "time": 1099,
     "timeDay": 1223,
@@ -123,11 +123,11 @@
     "url": "https://fachhoch.schule/",
     "icon": "https://icons.duckduckgo.com/ip3/fachhoch.schule.ico",
     "slug": "fachhoch-schule",
-    "status": "up",
+    "status": "down",
     "uptime": "93.84%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.25%",
+    "uptimeMonth": "93.24%",
     "uptimeYear": "93.53%",
     "time": 993,
     "timeDay": 898,
@@ -195,7 +195,8 @@
       "2026-09-13": 397,
       "2026-11-29": 1399,
       "2026-11-28": 1440,
-      "2026-11-27": 120
+      "2026-11-27": 120,
+      "2026-12-21": 0
     }
   }
 ]
